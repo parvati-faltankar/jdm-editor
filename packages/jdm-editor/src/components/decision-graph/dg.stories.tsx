@@ -560,7 +560,7 @@ const buildLargeSerializeGraph = (): DecisionGraphType => {
 
   return {
     nodes: [
-      { id: inputId, type: 'inputNode', position: { x: 80, y: 240 }, name: 'Request' },
+      { id: inputId, type: 'inputNode', position: { x: 80, y: 240 }, name: 'Start' },
       {
         id: tableId,
         type: 'decisionTableNode',
