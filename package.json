@@ -40,6 +40,13 @@
   "pnpm": {
     "overrides": {
       "axios@<0.30.0": ">=0.30.0"
-    }
+    },
+    "onlyBuiltDependencies": [
+      "@parcel/watcher",
+      "@swc/core",
+      "esbuild",
+      "nx",
+      "wasm-pack"
+    ]
   }
 }
