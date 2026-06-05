@@ -582,7 +582,7 @@ const buildLargeSerializeGraph = (): DecisionGraphType => {
         name: 'Big Function',
         content: { source: functionSource },
       },
-      { id: outputId, type: 'outputNode', position: { x: 720, y: 360 }, name: 'Response' },
+      { id: outputId, type: 'outputNode', position: { x: 720, y: 360 }, name: 'End' },
     ],
     edges: [
       { id: 'e-in-table', type: 'edge', sourceId: inputId, targetId: tableId },

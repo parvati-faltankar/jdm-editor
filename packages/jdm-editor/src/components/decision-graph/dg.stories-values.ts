@@ -16,7 +16,7 @@ export const defaultGraph = {
         x: 670,
         y: 250,
       },
-      name: 'Response',
+      name: 'End',
     },
     {
       id: '359173d8-0068-45f8-bb71-8240ad73201d',
@@ -187,7 +187,7 @@ export const defaultGraphCustomNode = {
         x: 675,
         y: 250,
       },
-      name: 'Response',
+      name: 'End',
     },
     {
       id: 'a70ede61-ba67-46fb-af25-c2d22afb2f0e',
@@ -237,7 +237,7 @@ export const defaultGraphInputsFormCustomNode = {
         x: 675,
         y: 250,
       },
-      name: 'Response',
+      name: 'End',
     },
     {
       id: 'a70ede61-ba67-46fb-af25-c2d22afb2f0e',
@@ -291,7 +291,7 @@ export const defaultGraphUnknownNode = {
         x: 685,
         y: 250,
       },
-      name: 'Response',
+      name: 'End',
     },
     {
       id: 'dc75f8e9-ea03-4de1-b48a-1d5b52076c66',
@@ -351,7 +351,7 @@ export const defaultGraphUnknownNode = {
 export const previousGraph = {
   nodes: [
     { id: 'ca98730e-a40f-4601-98cc-b5a57429596d', type: 'inputNode', position: { x: 70, y: 250 }, name: 'Start' },
-    { id: 'c5e747fe-b74b-4b74-9fd0-bfd7d67007c3', type: 'outputNode', position: { x: 670, y: 250 }, name: 'Response' },
+    { id: 'c5e747fe-b74b-4b74-9fd0-bfd7d67007c3', type: 'outputNode', position: { x: 670, y: 250 }, name: 'End' },
     {
       id: '359173d8-0068-45f8-bb71-8240ad73201d',
       type: 'decisionTableNode',
