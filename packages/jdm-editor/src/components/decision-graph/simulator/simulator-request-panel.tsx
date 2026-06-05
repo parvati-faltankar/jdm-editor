@@ -10,7 +10,7 @@ import type { DecisionGraphType } from '../dg-types';
 import { SimulatorEditor } from './simulator-editor';
 
 const requestTooltip =
-  'Your business context that enters through the Request node, starting the decision process. Supply JSON or JSON5 format.';
+  'Your business context that enters through the Start node, starting the decision process. Supply JSON or JSON5 format.';
 
 export type SimulatorRequestPanelProps = {
   defaultRequest?: string;
@@ -63,7 +63,7 @@ export const SimulatorRequestPanel: React.FC<SimulatorRequestPanelProps> = ({
             <Tooltip
               title={
                 !hasInputNode
-                  ? 'Request node is required to run the graph. Drag-and-drop it from the Components panel.'
+                  ? 'Start node is required to run the graph. Drag-and-drop it from the Components panel.'
                   : undefined
               }
             >
