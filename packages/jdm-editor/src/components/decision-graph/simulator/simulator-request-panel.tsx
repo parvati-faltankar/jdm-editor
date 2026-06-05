@@ -54,7 +54,7 @@ export const SimulatorRequestPanel: React.FC<SimulatorRequestPanelProps> = ({
       <div className={'grl-dg__simulator__section__bar grl-dg__simulator__section__bar--request'}>
         <Tooltip title={requestTooltip}>
           <Typography.Text style={{ fontSize: 13, cursor: 'help' }}>
-            Request
+            Start
             <InfoCircleOutlined style={{ fontSize: 10, marginLeft: 4, opacity: 0.5, verticalAlign: 'text-top' }} />
           </Typography.Text>
         </Tooltip>
