@@ -464,7 +464,7 @@ const businessModeGraph: DecisionGraphType = {
       id: 'output-1',
       type: 'outputNode',
       position: { x: 670, y: 250 },
-      name: 'Response',
+      name: 'End',
     },
     {
       id: 'dt-1',
